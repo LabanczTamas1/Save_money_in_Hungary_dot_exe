@@ -11,6 +11,7 @@ connectDB();
 
 // Routes
 app.use("/users", require("./routes/userRoutes"));
+app.use("/products", require("./routes/productRoutes"));
 
 // Swagger docs
 app.use("/api-docs", swaggerUi.serve, swaggerUi.setup(swaggerDocs));
